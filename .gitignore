@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Agent / IDE tooling
+.agents/
+.vscode/
+.idea/
+
+# Environment / OS
+.DS_Store
+.AppleDouble
+.LSOverride
+.env
+.env.*
+*.log
